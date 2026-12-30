@@ -1,0 +1,6 @@
+{
+  "name": "AI Movie Studio",
+  "description": "Transform simple story summaries into complete AI-generated movies with scripts, characters, storyboards, audio, and downloadable video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
