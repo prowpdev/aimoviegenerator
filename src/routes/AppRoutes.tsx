@@ -15,6 +15,7 @@ import { SettingsPage } from '../pages/settings/SettingsPage';
 import { StoryboardPage } from '../pages/storyboard/StoryboardPage';
 import { StoryboardsHubPage } from '../pages/storyboard/StoryboardsHubPage';
 import { TemplatesPage } from '../pages/templates/TemplatesPage';
+import { UploadsPage } from '../pages/uploads/UploadsPage';
 import { UsagePage } from '../pages/usage/UsagePage';
 import { ProtectedRoute } from './ProtectedRoute';
 import { PublicRoute } from './PublicRoute';
@@ -42,6 +43,7 @@ export function AppRoutes() {
             <Route path="/movies/:movieId/storyboard" element={<StoryboardPage />} />
             <Route path="/movies/:movieId/editor" element={<MovieEditorPage />} />
             <Route path="/storyboards" element={<StoryboardsHubPage />} />
+            <Route path="/uploads" element={<UploadsPage />} />
             <Route path="/media" element={<MediaLibraryPage />} />
             <Route path="/templates" element={<TemplatesPage />} />
             <Route path="/usage" element={<UsagePage />} />

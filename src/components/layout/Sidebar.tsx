@@ -10,6 +10,7 @@ import {
   PanelLeftOpen,
   PlusSquare,
   Settings,
+  Upload,
   X,
 } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
@@ -24,6 +25,7 @@ export const STUDIO_NAV_ITEMS = [
   { to: '/movies/create', label: 'Create Movie', Icon: PlusSquare, end: true },
   { to: '/movies', label: 'My Movies', Icon: Film, end: true },
   { to: '/storyboards', label: 'Storyboards', Icon: LayoutGrid, end: true },
+  { to: '/uploads', label: 'Uploads', Icon: Upload, end: true },
   { to: '/media', label: 'Media Library', Icon: FolderOpen, end: true },
   { to: '/templates', label: 'Templates', Icon: LayoutTemplate, end: true },
   { to: '/usage', label: 'Usage & Credits', Icon: CreditCard, end: true },

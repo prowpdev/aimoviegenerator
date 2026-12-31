@@ -42,6 +42,7 @@ function useHeaderBreadcrumbs(): BreadcrumbItem[] {
     const titles: Record<string, string> = {
       movies: 'My Movies',
       storyboards: 'Storyboards',
+      uploads: 'Video Uploads',
       media: 'Media Library',
       templates: 'Templates',
       usage: 'Usage & Credits',

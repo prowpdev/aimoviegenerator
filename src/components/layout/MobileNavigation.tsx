@@ -1,4 +1,4 @@
-import { Film, FolderOpen, LayoutDashboard, PlusSquare } from 'lucide-react';
+import { Film, LayoutDashboard, PlusSquare, Upload } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { cn } from '../../utils/cn';
 
@@ -6,7 +6,7 @@ const MOBILE_ITEMS = [
   { to: '/dashboard', label: 'Home', Icon: LayoutDashboard },
   { to: '/movies', label: 'Movies', Icon: Film },
   { to: '/movies/create', label: 'Create', Icon: PlusSquare },
-  { to: '/media', label: 'Media', Icon: FolderOpen },
+  { to: '/uploads', label: 'Uploads', Icon: Upload },
 ];
 
 export function MobileNavigation() {
